@@ -94,6 +94,25 @@ Uygulamanın bu sürümü kullanıcı hesabı veya sunucu tabanlı veritabanı k
 3. **Bütçeler** sayfasında kategorilere aylık harcama limitleri belirleyin.
 4. **Genel Bakış**, **Karşılaştırma** ve **Raporlar** ekranlarında finansal durumunuzu analiz edin.
 
+## Yapay Zekâ Kullanımı
+
+Projenin geliştirilmesi sırasında ChatGPT ve GitHub Copilot kullanılmıştır.
+
+### ChatGPT
+
+- Proje fikrinin, uygulama mimarisinin ve ekranların planlanması.
+- Geliştirme aşamalarının belirlenmesi ve GitHub Copilot için istemlerin hazırlanması.
+- Hataların değerlendirilmesi, çözüm önerileri ve test senaryolarının hazırlanması.
+- Proje dokümantasyonunun hazırlanması.
+
+### GitHub Copilot
+
+- React bileşenlerinin ve JavaScript hesaplama fonksiyonlarının geliştirilmesi.
+- CSS tasarımı, mobil uyumluluk ve LocalStorage entegrasyonu.
+- Hata ayıklama, kod düzenleme, build ve ESLint kontrolleri.
+
+Yapay zekâ tarafından üretilen kodlar geliştirme sürecinde değerlendirilmiş, uygulamanın özellikleri kullanıcı tarafından tarayıcıda test edilmiştir. Örneğin, aylık filtreleme sorunu tespit edilerek Copilot yardımıyla düzeltilmiş ve farklı aylara ait verilerle yeniden test edilmiştir.
+
 ## Geliştirici
 
 **Erdem Karagül** · [GitHub profili](https://github.com/ErdemKaragul)
