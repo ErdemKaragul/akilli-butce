@@ -1,0 +1,92 @@
+export const summary = [
+  {
+    id: 'income',
+    title: 'Toplam Gelir',
+    value: '84.500 TL',
+    change: '+12,5%',
+    detail: 'Geçen aya göre',
+    tone: 'income',
+  },
+  {
+    id: 'expense',
+    title: 'Toplam Gider',
+    value: '51.250 TL',
+    change: '-4,2%',
+    detail: 'Geçen aya göre',
+    tone: 'expense',
+  },
+  {
+    id: 'balance',
+    title: 'Mevcut Bakiye',
+    value: '33.250 TL',
+    change: '+8,1%',
+    detail: 'Bu aya göre',
+    tone: 'balance',
+  },
+  {
+    id: 'saving',
+    title: 'Tasarruf Oranı',
+    value: '%39',
+    change: '+3,8%',
+    detail: 'Geçen aya göre',
+    tone: 'saving',
+  },
+]
+
+export const monthlyFinance = [
+  { month: 'Oca', income: 5800, expense: 4200 },
+  { month: 'Şub', income: 6400, expense: 4600 },
+  { month: 'Mar', income: 6100, expense: 4900 },
+  { month: 'Nis', income: 7200, expense: 5100 },
+  { month: 'May', income: 6800, expense: 4700 },
+  { month: 'Haz', income: 7600, expense: 5300 },
+  { month: 'Tem', income: 7400, expense: 4900 },
+  { month: 'Ağu', income: 8100, expense: 5600 },
+  { month: 'Eyl', income: 7900, expense: 5200 },
+  { month: 'Eki', income: 8400, expense: 5800 },
+  { month: 'Kas', income: 8200, expense: 5400 },
+  { month: 'Ara', income: 8450, expense: 5125 },
+]
+
+export const recentTransactions = [
+  {
+    id: 1,
+    name: 'Maaş Ödemesi',
+    category: 'Gelir',
+    date: '12 Ara 2026',
+    amount: '+24.500 TL',
+    type: 'income',
+  },
+  {
+    id: 2,
+    name: 'Migros',
+    category: 'Market',
+    date: '11 Ara 2026',
+    amount: '-1.284 TL',
+    type: 'expense',
+  },
+  {
+    id: 3,
+    name: 'Kira Ödemesi',
+    category: 'Konut',
+    date: '10 Ara 2026',
+    amount: '-12.000 TL',
+    type: 'expense',
+  },
+  {
+    id: 4,
+    name: 'Freelance Proje',
+    category: 'Gelir',
+    date: '8 Ara 2026',
+    amount: '+8.250 TL',
+    type: 'income',
+  },
+  {
+    id: 5,
+    name: 'Spotify',
+    category: 'Eğlence',
+    date: '7 Ara 2026',
+    amount: '-119 TL',
+    type: 'expense',
+  },
+]
